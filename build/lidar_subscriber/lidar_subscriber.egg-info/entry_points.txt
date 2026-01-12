@@ -1,0 +1,2 @@
+[console_scripts]
+scan_sub = lidar_subscriber.scan_sub:main

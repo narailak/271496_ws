@@ -1,0 +1,45 @@
+[0.769s] Invoking command in '/home/tao/Desktop/271496_ws/build/assign2_660610828': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/assign2_660610828/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tao/Desktop/271496_ws/build/assign2_660610828/build
+[0.898s] running develop
+[0.964s] Removing /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2-660610828.egg-link (link to .)
+[0.987s] Invoked command in '/home/tao/Desktop/271496_ws/build/assign2_660610828' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/assign2_660610828/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tao/Desktop/271496_ws/build/assign2_660610828/build
+[0.988s] Invoking command in '/home/tao/Desktop/271496_ws/src/assign2_660610828': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/assign2_660610828/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/assign2_660610828 build --build-base /home/tao/Desktop/271496_ws/build/assign2_660610828/build install --record /home/tao/Desktop/271496_ws/build/assign2_660610828/install.log --single-version-externally-managed install_data --force
+[1.098s] running egg_info
+[1.104s] writing ../../build/assign2_660610828/assign2_660610828.egg-info/PKG-INFO
+[1.105s] writing dependency_links to ../../build/assign2_660610828/assign2_660610828.egg-info/dependency_links.txt
+[1.105s] writing entry points to ../../build/assign2_660610828/assign2_660610828.egg-info/entry_points.txt
+[1.105s] writing requirements to ../../build/assign2_660610828/assign2_660610828.egg-info/requires.txt
+[1.105s] writing top-level names to ../../build/assign2_660610828/assign2_660610828.egg-info/top_level.txt
+[1.117s] reading manifest file '../../build/assign2_660610828/assign2_660610828.egg-info/SOURCES.txt'
+[1.118s] writing manifest file '../../build/assign2_660610828/assign2_660610828.egg-info/SOURCES.txt'
+[1.118s] running build
+[1.118s] running build_py
+[1.118s] creating /home/tao/Desktop/271496_ws/build/assign2_660610828/build
+[1.118s] creating /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib
+[1.118s] creating /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+[1.118s] copying assign2_660610828/listener2.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+[1.118s] copying assign2_660610828/listener1.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+[1.119s] copying assign2_660610828/talker.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+[1.119s] copying assign2_660610828/__init__.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+[1.119s] running install
+[1.122s] running install_lib
+[1.128s] creating /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+[1.128s] copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/listener2.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+[1.128s] copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/listener1.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+[1.128s] copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/talker.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+[1.129s] copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/__init__.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+[1.129s] byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/listener2.py to listener2.cpython-312.pyc
+[1.129s] byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/listener1.py to listener1.cpython-312.pyc
+[1.129s] byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/talker.py to talker.cpython-312.pyc
+[1.129s] byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/__init__.py to __init__.cpython-312.pyc
+[1.130s] running install_data
+[1.130s] copying resource/assign2_660610828 -> /home/tao/Desktop/271496_ws/install/assign2_660610828/share/ament_index/resource_index/packages
+[1.130s] copying package.xml -> /home/tao/Desktop/271496_ws/install/assign2_660610828/share/assign2_660610828
+[1.130s] copying launch/assign5.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/share/assign2_660610828/launch
+[1.131s] running install_egg_info
+[1.138s] Copying ../../build/assign2_660610828/assign2_660610828.egg-info to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828-0.0.1-py3.12.egg-info
+[1.138s] running install_scripts
+[1.187s] Installing listener1 script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+[1.188s] Installing listener2 script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+[1.188s] Installing talker script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+[1.188s] writing list of installed files to '/home/tao/Desktop/271496_ws/build/assign2_660610828/install.log'
+[1.212s] Invoked command in '/home/tao/Desktop/271496_ws/src/assign2_660610828' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/assign2_660610828/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/assign2_660610828 build --build-base /home/tao/Desktop/271496_ws/build/assign2_660610828/build install --record /home/tao/Desktop/271496_ws/build/assign2_660610828/install.log --single-version-externally-managed install_data --force

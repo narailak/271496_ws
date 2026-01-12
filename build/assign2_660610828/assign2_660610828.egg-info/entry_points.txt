@@ -1,0 +1,4 @@
+[console_scripts]
+listener1 = assign2_660610828.listener1:main
+listener2 = assign2_660610828.listener2:main
+talker = assign2_660610828.talker:main

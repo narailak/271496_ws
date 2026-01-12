@@ -1,0 +1,19 @@
+[0.582s] Invoking command in '/home/tao/Desktop/271496_ws/build/assign2_660610828': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/assign2_660610828/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tao/Desktop/271496_ws/build/assign2_660610828/build --no-deps symlink_data
+[0.774s] running develop
+[0.837s] running egg_info
+[0.843s] writing assign2_660610828.egg-info/PKG-INFO
+[0.843s] writing dependency_links to assign2_660610828.egg-info/dependency_links.txt
+[0.843s] writing entry points to assign2_660610828.egg-info/entry_points.txt
+[0.843s] writing requirements to assign2_660610828.egg-info/requires.txt
+[0.843s] writing top-level names to assign2_660610828.egg-info/top_level.txt
+[0.856s] reading manifest file 'assign2_660610828.egg-info/SOURCES.txt'
+[0.856s] writing manifest file 'assign2_660610828.egg-info/SOURCES.txt'
+[0.863s] running build_ext
+[0.863s] Creating /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2-660610828.egg-link (link to .)
+[0.863s] Installing listener1 script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+[0.863s] Installing listener2 script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+[0.863s] Installing talker script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+[0.863s] 
+[0.863s] Installed /home/tao/Desktop/271496_ws/build/assign2_660610828
+[0.863s] running symlink_data
+[0.887s] Invoked command in '/home/tao/Desktop/271496_ws/build/assign2_660610828' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/assign2_660610828/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tao/Desktop/271496_ws/build/assign2_660610828/build --no-deps symlink_data

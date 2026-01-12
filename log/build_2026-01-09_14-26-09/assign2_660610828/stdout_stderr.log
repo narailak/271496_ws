@@ -1,0 +1,41 @@
+running develop
+Removing /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2-660610828.egg-link (link to .)
+running egg_info
+writing ../../build/assign2_660610828/assign2_660610828.egg-info/PKG-INFO
+writing dependency_links to ../../build/assign2_660610828/assign2_660610828.egg-info/dependency_links.txt
+writing entry points to ../../build/assign2_660610828/assign2_660610828.egg-info/entry_points.txt
+writing requirements to ../../build/assign2_660610828/assign2_660610828.egg-info/requires.txt
+writing top-level names to ../../build/assign2_660610828/assign2_660610828.egg-info/top_level.txt
+reading manifest file '../../build/assign2_660610828/assign2_660610828.egg-info/SOURCES.txt'
+writing manifest file '../../build/assign2_660610828/assign2_660610828.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/tao/Desktop/271496_ws/build/assign2_660610828/build
+creating /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib
+creating /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+copying assign2_660610828/listener2.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+copying assign2_660610828/listener1.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+copying assign2_660610828/talker.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+copying assign2_660610828/__init__.py -> /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828
+running install
+running install_lib
+creating /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/listener2.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/listener1.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/talker.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+copying /home/tao/Desktop/271496_ws/build/assign2_660610828/build/lib/assign2_660610828/__init__.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828
+byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/listener2.py to listener2.cpython-312.pyc
+byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/listener1.py to listener1.cpython-312.pyc
+byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/talker.py to talker.cpython-312.pyc
+byte-compiling /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828/__init__.py to __init__.cpython-312.pyc
+running install_data
+copying resource/assign2_660610828 -> /home/tao/Desktop/271496_ws/install/assign2_660610828/share/ament_index/resource_index/packages
+copying package.xml -> /home/tao/Desktop/271496_ws/install/assign2_660610828/share/assign2_660610828
+copying launch/assign5.py -> /home/tao/Desktop/271496_ws/install/assign2_660610828/share/assign2_660610828/launch
+running install_egg_info
+Copying ../../build/assign2_660610828/assign2_660610828.egg-info to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/python3.12/site-packages/assign2_660610828-0.0.1-py3.12.egg-info
+running install_scripts
+Installing listener1 script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+Installing listener2 script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+Installing talker script to /home/tao/Desktop/271496_ws/install/assign2_660610828/lib/assign2_660610828
+writing list of installed files to '/home/tao/Desktop/271496_ws/build/assign2_660610828/install.log'

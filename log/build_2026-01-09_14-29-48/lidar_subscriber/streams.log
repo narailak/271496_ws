@@ -1,0 +1,21 @@
+[0.448s] Invoking command in '/home/tao/Desktop/271496_ws/build/lidar_subscriber': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/lidar_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/lidar_subscriber/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tao/Desktop/271496_ws/build/lidar_subscriber/build --no-deps symlink_data --force
+[0.578s] running develop
+[0.641s] running egg_info
+[0.647s] writing lidar_subscriber.egg-info/PKG-INFO
+[0.648s] writing dependency_links to lidar_subscriber.egg-info/dependency_links.txt
+[0.648s] writing entry points to lidar_subscriber.egg-info/entry_points.txt
+[0.648s] writing requirements to lidar_subscriber.egg-info/requires.txt
+[0.648s] writing top-level names to lidar_subscriber.egg-info/top_level.txt
+[0.660s] reading manifest file 'lidar_subscriber.egg-info/SOURCES.txt'
+[0.660s] writing manifest file 'lidar_subscriber.egg-info/SOURCES.txt'
+[0.667s] running build_ext
+[0.667s] Creating /home/tao/Desktop/271496_ws/install/lidar_subscriber/lib/python3.12/site-packages/lidar-subscriber.egg-link (link to .)
+[0.668s] Installing scan_sub script to /home/tao/Desktop/271496_ws/install/lidar_subscriber/lib/lidar_subscriber
+[0.668s] 
+[0.668s] Installed /home/tao/Desktop/271496_ws/build/lidar_subscriber
+[0.668s] running symlink_data
+[0.668s] symbolically linking /home/tao/Desktop/271496_ws/build/lidar_subscriber/resource/lidar_subscriber -> /home/tao/Desktop/271496_ws/install/lidar_subscriber/share/ament_index/resource_index/packages
+[0.668s] symbolically linking /home/tao/Desktop/271496_ws/build/lidar_subscriber/package.xml -> /home/tao/Desktop/271496_ws/install/lidar_subscriber/share/lidar_subscriber
+[0.668s] creating /home/tao/Desktop/271496_ws/install/lidar_subscriber/share/lidar_subscriber/launch
+[0.668s] error: [Errno 2] No such file or directory: '/home/tao/Desktop/271496_ws/install/lidar_subscriber/share/lidar_subscriber/launch/lidar_avg.launch.py'
+[0.686s] Invoked command in '/home/tao/Desktop/271496_ws/build/lidar_subscriber' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tao/Desktop/271496_ws/build/lidar_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tao/Desktop/271496_ws/install/lidar_subscriber/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tao/Desktop/271496_ws/build/lidar_subscriber/build --no-deps symlink_data --force

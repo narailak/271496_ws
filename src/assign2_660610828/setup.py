@@ -1,3 +1,5 @@
+import os
+from glob import glob
 from setuptools import setup
 
 package_name = 'assign2_660610828'
@@ -12,6 +14,8 @@ setup(
          ['resource/' + package_name]),
         ('share/' + package_name,
          ['package.xml']),
+        (os.path.join('share', package_name, 'launch'), glob('launch/*'))
+
     ],
 
     install_requires=['setuptools'],

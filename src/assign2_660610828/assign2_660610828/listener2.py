@@ -16,7 +16,7 @@ class Hearer2Node(Node):
         )
 
     def callback(self, msg):
-        self.get_logger().info("SUB2 get /gossip_660610828")
+        self.get_logger().info('SUB2 get "%s"' % msg.data)
 
 
 def main(args=None):
